@@ -9,9 +9,9 @@ and CI on every push.
 | App | Type | What's covered |
 |---|---|---|
 | [Sauce Demo](https://www.saucedemo.com) | Web UI | Login (valid, locked-out, invalid, data-driven), session reuse, product sorting, cart, checkout with totals and tax maths, form validation, accessibility (axe), known-defect tracking |
-| [Restful Booker](https://restful-booker.herokuapp.com/apidoc/index.html) | REST API | Token auth, full booking CRUD, search, 404s, authorisation (no token / forged token), input validation |
+| [Restful Booker](https://restful-booker.herokuapp.com/apidoc/index.html) | REST API | Health check, JSON contract, token auth, full booking CRUD, search (including no-match), 404s, authorisation (no token / forged token), input validation |
 
-**57 tests** across Chromium, WebKit and the API project.
+**60 tests** across Chromium, WebKit and the API project.
 
 ## Highlights
 - **Page Object Model** in [`src/pages`](src/pages) with `data-test` locators (`testIdAttribute`), no CSS chains.
@@ -34,7 +34,7 @@ src/
 tests/
   setup/auth.setup.ts       logs in once, saves storage state
   ui/                       login, inventory, checkout, accessibility, known defects
-  api/                      auth, booking lifecycle + authorisation, validation
+  api/                      health + contract, auth, booking lifecycle + authorisation, validation
 ```
 
 ## Run it
