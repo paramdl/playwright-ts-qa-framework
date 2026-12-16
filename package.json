@@ -16,8 +16,8 @@
   "license": "MIT",
   "author": "Prashanth DL",
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
-    "@playwright/test": "^1.64.1",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.0",
     "@types/node": "^26.6.6",
     "typescript": "^7.0.2"
   }
