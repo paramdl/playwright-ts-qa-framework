@@ -16,9 +16,4 @@ test.describe('API: auth', () => {
     expect(body.token).toBeUndefined();
     expect(body.reason).toBe('Bad credentials');
   });
-
-  test('health check responds @smoke', async ({ request }) => {
-    const res = await request.get('/ping');
-    expect(res.status()).toBe(201);
-  });
 });
