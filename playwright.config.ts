@@ -8,7 +8,7 @@ export const STANDARD_USER_STATE = 'playwright/.auth/standard_user.json';
  * Projects:
  *   setup        - logs in once as standard_user and saves the session
  *   ui-chromium  - UI tests in Chromium, reusing that session
- *   ui-firefox   - the same UI tests in Firefox
+ *   ui-webkit    - the same UI tests in WebKit
  *   api          - pure request-context tests, no browser
  */
 export default defineConfig({
